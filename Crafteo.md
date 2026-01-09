@@ -1,1 +1,79 @@
 # Crafteo
+
+## Obtención
+
+### Recursos
+* Regolito
+* Mineral de Hierro
+* Mineral de Aluminio
+* Mineral de Cobre
+* Minerales Raros
+* Hielo
+* CO<sub>2</sub>
+
+### Compuestos
+* Hierro &rarr; Mineral de Hierro
+* Aluminio &rarr; Mineral de Aluminio
+* Ceramica &rarr; Regolito + Calor
+* Plastico &rarr; Agua + CO2
+* Agua &rarr; Hielo
+* Cobre &rarr; Mineral de Cobre
+* Caucho &rarr; Agua + CO2
+* Vidrio &rarr; Regolito + calor + Ceramica
+* Electrolito &rarr; Metales Raros + Agua + CO2
+* Silicio &rarr; Metales Raros
+
+### Componentes
+* Estructura Metalica &rarr; Hierro + Aluminio
+* Revestimiento &rarr; Ceramica + Plastico
+* Motor &rarr; Bobinas + Estructura Metalica
+* Bobinas &rarr; Cobre + Imanes
+* Imanes &rarr; Hierro + Electricidad 
+* Ruedas &rarr; Caucho + Estructura Metalica
+* Estructura de Aluminio &rarr; Aluminio
+* Celdas Solares &rarr; Silicio + Cobre
+* Celdas Electroquimicas &rarr; Electrolito + Cobre
+* Electronica &rarr; Silicio + Cobre + Plastico
+
+### Utilidades
+* Chasis &rarr; Estructura Metalica + Revestimiento
+* Transmision &rarr; Motor + Ruedas
+* Almacenaje &rarr; Estructura de Aluminio + Revestimiento
+* Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
+* Baterias &rarr; Electrolito + Revestimiento + Electronica
+* Cables &rarr; Cobre
+
+## Construcción
+* Chasis &rarr; Taller
+* Transmision &rarr; Taller
+* Almacenaje &rarr; Taller
+* Paneles Solares &rarr; Taller
+* Baterias &rarr; Taller
+* Cables &rarr; Taller
+* Estructura Metalica &rarr; Fundicion
+* Revestimiento &rarr; Quimica
+* Motor &rarr; Taller
+* Bobinas &rarr; Taller
+* Imanes &rarr; Taller
+* Ruedas &rarr; Taller
+* Estructura de Aluminio &rarr;	Fundicion
+* Celdas Solares &rarr; Quimica
+* Celdas Electroquimicas &rarr;	Taller
+* Electronica &rarr; Taller
+* Hierro &rarr; Refineria
+* Aluminio &rarr; Refineria
+* Ceramica &rarr; Horno
+* Plastico &rarr; Quimica
+* Agua &rarr; Horno
+* Cobre	&rarr; Refineria
+* Caucho &rarr; Refineria
+* Vidrio &rarr; Fundicion
+* Electrolito &rarr; Quimica
+* Mineral de Hierro &rarr; Recursos
+* Mineral de Aluminio &rarr; Recursos
+* Mineral de Cobre &rarr; Recursos
+* Metales Raros &rarr; Recursos
+* Silicio &rarr; Refineria
+* Regolito &rarr; Recursos
+* Hielo &rarr; Recursos
+* CO2 &rarr; Recursos
