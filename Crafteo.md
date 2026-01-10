@@ -60,7 +60,7 @@
 * Ruedas &rarr; Taller
 * Estructura de Aluminio &rarr;	Fundicion
 * Celdas Solares &rarr; Quimica
-* Celdas Electroquimicas &rarr;	Taller
+* Celdas Electroquimicas &rarr;	Quimica
 * Electronica &rarr; Taller
 * Hierro &rarr; Refineria
 * Aluminio &rarr; Refineria
