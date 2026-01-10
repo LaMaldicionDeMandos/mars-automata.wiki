@@ -33,7 +33,7 @@
 * Imanes &rarr; Hierro + Sal + Electricidad 
 * Ruedas &rarr; Caucho + Estructura Metalica
 * Estructura de Aluminio &rarr; Aluminio
-* Celdas Solares &rarr; Silicio + Cobre
+* Celdas Solares &rarr; Silicio + Cobre + Ceramica
 * Celdas Electroquimicas &rarr; Electrolito + Cobre
 * Electronica &rarr; Silicio + Cobre + Plastico
 
