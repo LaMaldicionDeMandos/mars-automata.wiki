@@ -18,7 +18,7 @@ Se utiliza para contener materiales, tiene una capacidad limitada
 * **Estructura de Aluminio**
 * **Revestimiento**
 
-## Drill
+## Drill (Taladro)
 Se utiliza para minar cualquier mineral, hielo o sales. Tiene una capacidad de contener de 1, ese valor se puede obtener y almacenar 
 ### Funciones
 * **`mine()`**
