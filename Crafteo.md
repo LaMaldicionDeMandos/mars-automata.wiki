@@ -42,7 +42,7 @@
 * Transmision &rarr; Motor + Ruedas
 * Almacenaje &rarr; Estructura de Aluminio + Revestimiento
 * Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
-* Baterias &rarr; Electrolito + Revestimiento + Electronica
+* Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
 
 ## Construcción
