@@ -56,7 +56,7 @@
 * Revestimiento &rarr; Quimica
 * Motor &rarr; Taller
 * Bobinas &rarr; Taller
-* Imanes &rarr; Taller
+* Imanes &rarr; Quimica
 * Ruedas &rarr; Taller
 * Estructura de Aluminio &rarr;	Fundicion
 * Celdas Solares &rarr; Quimica
