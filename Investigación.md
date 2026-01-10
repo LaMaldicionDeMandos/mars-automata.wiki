@@ -5,18 +5,5 @@ Al descubrirse algo, se desbloquea lo que se puede descubrir y ademas se muestra
 
 ## Investigaciones
 Los recusros naturales se descubren, no se investigan
-Regolito
 
-Mineral de Hierro
-
-Mineral de Aluminio
-
-Mineral de Cobre
-
-Minerales Raros
-
-Hielo
-
-Regolito Salino
-
-CO<sub>2</sub>
+![alt](https://drive.google.com/file/d/1IFLjjCNHBtcnuEsNWtkwSWA1_7bUMbeK/view?usp=drive_link)
