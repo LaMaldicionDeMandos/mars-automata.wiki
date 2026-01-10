@@ -1,6 +1,6 @@
 # Welcome to the mars-automata wiki!
 
-##Indice
+## Indice
 * [[Crafteo]]
 * [[Condiciones Iniciales]]
 
