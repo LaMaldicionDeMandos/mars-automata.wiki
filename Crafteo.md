@@ -9,6 +9,7 @@
 * Mineral de Cobre
 * Minerales Raros
 * Hielo
+* Regolito salino (**Nota:** El regolito salino se puede encontrar en regolito al rededor del hielo y debajo o en lagos secos) 
 * CO<sub>2</sub>
 
 ### Compuestos
@@ -20,15 +21,16 @@
 * Cobre &rarr; Mineral de Cobre
 * Caucho &rarr; Agua + CO2
 * Vidrio &rarr; Regolito + calor + Ceramica
-* Electrolito &rarr; Metales Raros + Agua + CO2
+* Electrolito &rarr; Metales Raros + Sal + Agua + CO2
 * Silicio &rarr; Metales Raros
+* Sal &rarr; Regolito Salino
 
 ### Componentes
 * Estructura Metalica &rarr; Hierro + Aluminio
 * Revestimiento &rarr; Ceramica + Plastico
 * Motor &rarr; Bobinas + Estructura Metalica
 * Bobinas &rarr; Cobre + Imanes
-* Imanes &rarr; Hierro + Electricidad 
+* Imanes &rarr; Hierro + Sal + Electricidad 
 * Ruedas &rarr; Caucho + Estructura Metalica
 * Estructura de Aluminio &rarr; Aluminio
 * Celdas Solares &rarr; Silicio + Cobre
