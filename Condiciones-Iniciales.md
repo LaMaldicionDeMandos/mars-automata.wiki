@@ -21,5 +21,5 @@ Hasta que se puedan obtener todos los recursos para construir las cosas, necesit
 * **Contenedores:** Se van a necesitar varios contenedores
 * **Modulo de Minado:** Sirve para extraer regolito de las rocas y minerales de metales extraidos de minas. Tambien son capaces de cargar en contenedores.
 * **Modulo de construcción:** Son los Automatas que van a poder interactuar con el taller y la Planta quimica
-* **Modulo de reconocimiento: ** Sirve para cartografiar la superficie, al inicio hay niebla de guerra, por lo que se tiene que cartografiar.
+* **Modulo de reconocimiento:** Sirve para cartografiar la superficie, al inicio hay niebla de guerra, por lo que se tiene que cartografiar.
 
