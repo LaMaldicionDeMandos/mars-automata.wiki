@@ -21,7 +21,7 @@
 * Cobre &rarr; Mineral de Cobre
 * Caucho &rarr; Agua + CO2
 * Vidrio &rarr; Regolito + calor + Ceramica
-* Electrolito &rarr; Metales Raros + Sal + Agua + CO2
+* Electrolito &rarr; Sal + Agua + CO2
 * Silicio &rarr; Metales Raros
 * Sal &rarr; Regolito Salino
 
