@@ -2,5 +2,6 @@
 
 ##Indice
 * [[Crafteo]]
+* [[Condiciones Iniciales]]
 
 
