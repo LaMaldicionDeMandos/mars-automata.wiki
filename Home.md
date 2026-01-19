@@ -4,5 +4,6 @@
 * [[Crafteo]]
 * [[Condiciones Iniciales]]
 * [[Modulos]]
+* [[Automata Arquitectura]]
 
 
