@@ -6,6 +6,5 @@ Al descubrirse algo, se desbloquea lo que se puede descubrir y ademas se muestra
 ## Investigaciones
 Los recusros naturales se descubren, no se investigan
 
-<img width="1188" height="679" alt="image" src="https://github.com/user-attachments/assets/a2dbaf90-4ba6-4477-ad3a-04fb72f3abe5" />
-
+<img width="1182" height="671" alt="image" src="https://github.com/user-attachments/assets/500b1831-7b17-45b6-8d94-5ef5b5cd1f9f" />
 
