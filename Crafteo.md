@@ -28,7 +28,7 @@
 * Sal &rarr; Regolito Salino
 
 ### Componentes
-* Estructura Metalica &rarr; Hierro + Aluminio
+* Estructura Metalica &rarr; Acero+ Aluminio
 * Revestimiento &rarr; Ceramica + Plastico
 * Engranaje &rarr; Acero
 * Motor &rarr; Bobinas + Estructura Metalica
