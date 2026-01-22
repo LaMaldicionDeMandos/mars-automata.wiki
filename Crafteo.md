@@ -32,6 +32,7 @@
 * Revestimiento &rarr; Ceramica + Plastico
 * Engranaje &rarr; Acero
 * Motor &rarr; Bobinas + Estructura Metalica + Lubricantes
+* Helice &rarr; Engranajes + Plastico + Lubricantes
 * Bobinas &rarr; Cobre + Imanes
 * Imanes &rarr; Hierro + Sal + Electricidad 
 * Ruedas &rarr; Caucho + Estructura Metalica
@@ -43,7 +44,8 @@
 * Antena &rarr; Estructura Metalica + Cobre
 
 ### Utilidades
-* Chasis &rarr; Estructura Metalica + Revestimiento
+* Chasis Normal &rarr; Estructura Metalica + Revestimiento
+* Chasis Pequeño &rarr; Estructura de Aluminio + Revestimiento
 * Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
 * Camara &rarr; Electronica + Vidrio
@@ -60,8 +62,11 @@
 * Construcción &rarr; Estructura de Aluminio + Brazos Roboticos
 * Generador Solar &rarr; Electronica + Panel Solar
 * GPS &rarr; Radar + Revestimiento
+* Helicoptero &rarr; Motor + Helice + Electronica
 
 ## Construcción
+* Helice &rarr; Taller
+* Helicoptero &rarr; Taller
 * GPS &rarr; Taller
 * Radar &rarr; Taller
 * Generador Solar &rarr; Taller
@@ -71,7 +76,8 @@
 * Reconocimiento &rarr; Taller
 * Camara &rarr; Taller
 * Memoria &rarr; Taller
-* Chasis &rarr; Taller
+* Chasis Normal &rarr; Taller
+* Chasis Pequeño &rarr; Taller
 * Transmision &rarr; Taller
 * Almacenaje &rarr; Taller
 * Paneles Solares &rarr; Taller
