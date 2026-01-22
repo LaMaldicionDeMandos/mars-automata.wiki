@@ -48,6 +48,7 @@
 * Cables &rarr; Cobre
 * Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
 * Camara &rarr; Electronica + Vidrio
+* Brazos Roboticos &rarr; Engranajes + Lubricantes + Electronica
 
 ### Modulos
 * Transmision &rarr; Motor + Ruedas
@@ -55,9 +56,10 @@
 * Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
 * Memoria &rarr; Revestimiento + Electronica
 * Reconocimiento &rarr; Camara + Censores + Antena
-* Construcción &rarr; Estructura de Aluminio + Engranajes + Electronica
+* Construcción &rarr; Estructura de Aluminio + Brazos Roboticos
 
 ## Construcción
+* Brazos Roboticos &rarr; Taller
 * Construccion &rarr; Taller
 * Antena &rarr; Taller
 * Reconocimiento &rarr; Taller
