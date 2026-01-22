@@ -76,8 +76,8 @@
 * Reconocimiento &rarr; Taller
 * Camara &rarr; Taller
 * Memoria &rarr; Taller
-* Chasis Normal &rarr; Impresora
-* Chasis Pequeño &rarr; Impresora
+* Chasis Normal &rarr; Taller
+* Chasis Pequeño &rarr; Taller
 * Transmision &rarr; Taller
 * Almacenaje &rarr; Taller
 * Paneles Solares &rarr; Taller
