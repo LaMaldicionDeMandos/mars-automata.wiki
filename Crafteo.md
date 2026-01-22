@@ -48,8 +48,10 @@
 * Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
 * Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
+* Memoria &rarr; Revestimiento + Electronica
 
 ## Construcción
+* Memoria &rarr; Taller
 * Chasis &rarr; Taller
 * Transmision &rarr; Taller
 * Almacenaje &rarr; Taller
