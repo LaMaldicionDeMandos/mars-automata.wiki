@@ -67,7 +67,7 @@
 * Celdas Electroquimicas &rarr;	Quimica
 * Electronica &rarr; Taller
 * Engranaje &rarr; Funcicion
-* Acero &rarr; Horno
+* Acero &rarr; Fundicion
 * Hierro &rarr; Refineria
 * Aluminio &rarr; Refineria
 * Ceramica &rarr; Horno
