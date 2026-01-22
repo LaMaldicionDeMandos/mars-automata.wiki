@@ -48,6 +48,7 @@
 * Cables &rarr; Cobre
 * Camara &rarr; Electronica + Vidrio
 * Brazos Roboticos &rarr; Engranajes + Lubricantes + Electronica
+* Radar &rarr; Estructura de Aluminio + Antena + Electronica
 
 ### Modulos
 * Transmision &rarr; Motor + Ruedas
@@ -57,8 +58,13 @@
 * Memoria &rarr; Revestimiento + Electronica
 * Reconocimiento &rarr; Camara + Censores + Antena
 * Construcción &rarr; Estructura de Aluminio + Brazos Roboticos
+* Generador Solar &rarr; Electronica + Panel Solar
+* GPS &rarr; Radar + Revestimiento
 
 ## Construcción
+* GPS &rarr; Taller
+* Radar &rarr; Taller
+* Generador Solar &rarr; Taller
 * Brazos Roboticos &rarr; Taller
 * Construccion &rarr; Taller
 * Antena &rarr; Taller
