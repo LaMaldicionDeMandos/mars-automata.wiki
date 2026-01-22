@@ -22,7 +22,7 @@ Se utiliza para contener materiales, tiene una capacidad limitada
 Se utiliza para minar cualquier mineral, hielo o sales. Tiene una capacidad de contener de 1, ese valor se puede obtener y almacenar 
 ### Funciones
 * **`async mine(Direction direction)`**
-* **`async deposit(Module<Deposit> module)`**
+* **`async deposit(Module<Container> container)`**
 ### Requiere:
 * **Estructura Metalica**
 * **Cabezal Perforante**
@@ -47,3 +47,61 @@ Tambien permite detectar yasimientos en determinada direccion
 * **Camara**
 * **Sensores**
 * **Antena**
+
+## Builder (Construccion)
+Permite usar todas las maquina asi como ensamblar cosas en el taller, tambien permite transportar e intercambiar Almacenamientos y dejar items en lugares o almacenamientos. Ademas tiene una base de datos de todo lo que se puede construir en las diferentes maquinas.
+
+La base de datos puede actualizarse via wifi si el Automata posee tambien un modulo de comunicacion, sino debe ir a la base a actualizarse.
+### Funciones
+* **`updateWifi()`**
+* **`update()`**
+* **`configureMachine(Machine machine, Blueprint blueprint)`**
+* **`build(Machine<Workshop> machine, Blueprint blueprint)`**
+* **`getItem(Direction direction)`**
+* **`getItem(Module<Container> container)`**
+* **`deposit(Direction direction)`**
+* **`deposit(Module<Container> container)`**
+* **`getBluprints()`**
+* **`getBluprints(Machine machine)`**
+
+### Requiere:
+* **Estructura de Aluminio**
+* **Brazo Robotico**
+
+## Solar Panels
+Es pasivo, si es de dia carga la bateria.
+Podria llenarse de polvo y requeriria limpieza.
+
+### Funciones
+* **`efficiency()`** Otorga un porcentaje de eficiencia, si es de dia y esta limpio retorna 100%, si es de noche retorna 0% y si esta sucio retorna 0% < eficiencia < 100%
+
+### Requiere:
+* **Estructura de Aluminio**
+* **Celdas Solares**
+* **Vidrio**
+* **Electronica**
+
+## GPS
+Permite a un Automata poder ir a un lugar especifico, usa pathfinding para encontrar el camino adecuado, se puede configurar que hacer en caso de colicion. El modulo se comunica con el modulo de transmision, si no tiene, se producira un error.
+### Funciones
+* **`configureCollitions(Direction direction)`** Si hay una colicion se mueve en la direccion indicada, si no recibe nada se queda en el lugar, al terminar la acciion recalcula el camino.
+* **`goTo(Position position)`**
+
+### Requiere:
+* **Antena**
+* **Revestimiento**
+* **Electronica**
+
+## Messages System (Modulo de comunicacion)
+Permite comunicarse con el sistema de mensajeria de la base. Esto permite poder tener un sistema de mensajes entre Automatas.
+### Funciones
+* **`putMessage(string topic, string message, Array params)`** 
+* **`peek(string topic)`** 
+* **`peekAll(string topic)`** 
+* **`consume(string topic)`** 
+* **`consume(string topic, int index)`** 
+
+### Requiere:
+* **Antena**
+* **Revestimiento**
+* **Electronica**
