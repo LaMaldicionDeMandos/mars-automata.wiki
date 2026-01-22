@@ -31,7 +31,7 @@
 * Estructura Metalica &rarr; Acero+ Aluminio
 * Revestimiento &rarr; Ceramica + Plastico
 * Engranaje &rarr; Acero
-* Motor &rarr; Bobinas + Estructura Metalica
+* Motor &rarr; Bobinas + Estructura Metalica + Lubricantes
 * Bobinas &rarr; Cobre + Imanes
 * Imanes &rarr; Hierro + Sal + Electricidad 
 * Ruedas &rarr; Caucho + Estructura Metalica
