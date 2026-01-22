@@ -14,9 +14,11 @@
 
 ### Compuestos
 * Hierro &rarr; Mineral de Hierro
+* Acero &rarr; Hierro + Aluminio
 * Aluminio &rarr; Mineral de Aluminio
 * Ceramica &rarr; Regolito + Calor
 * Plastico &rarr; Agua + CO2
+* Lubricantes &rarr; Agua + CO2
 * Agua &rarr; Hielo
 * Cobre &rarr; Mineral de Cobre
 * Caucho &rarr; Agua + CO2
@@ -28,6 +30,7 @@
 ### Componentes
 * Estructura Metalica &rarr; Hierro + Aluminio
 * Revestimiento &rarr; Ceramica + Plastico
+* Engranaje &rarr; Acero
 * Motor &rarr; Bobinas + Estructura Metalica
 * Bobinas &rarr; Cobre + Imanes
 * Imanes &rarr; Hierro + Sal + Electricidad 
@@ -44,6 +47,7 @@
 * Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
 * Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
+* Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
 
 ## Construcción
 * Chasis &rarr; Taller
@@ -62,10 +66,13 @@
 * Celdas Solares &rarr; Quimica
 * Celdas Electroquimicas &rarr;	Quimica
 * Electronica &rarr; Taller
+* Engranaje &rarr; Funcicion
+* Acero &rarr; Horno
 * Hierro &rarr; Refineria
 * Aluminio &rarr; Refineria
 * Ceramica &rarr; Horno
 * Plastico &rarr; Quimica
+* Lubricantes &rarr; Quimica
 * Agua &rarr; Horno
 * Cobre	&rarr; Refineria
 * Caucho &rarr; Refineria
