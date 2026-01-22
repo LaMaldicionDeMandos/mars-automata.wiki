@@ -39,6 +39,8 @@
 * Celdas Solares &rarr; Silicio + Cobre + Ceramica
 * Celdas Electroquimicas &rarr; Electrolito + Cobre
 * Electronica &rarr; Silicio + Cobre + Plastico
+* Sensores &rarr; Silicio + Plastico + Minerales Raros
+* Antena &rarr; Estructura Metalica + Cobre
 
 ### Utilidades
 * Chasis &rarr; Estructura Metalica + Revestimiento
@@ -49,8 +51,13 @@
 * Cables &rarr; Cobre
 * Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
 * Memoria &rarr; Revestimiento + Electronica
+* Camara &rarr; Electronica + Vidrio
+* Reconocimiento &rarr; Camara + Censores + Antena
 
 ## Construcción
+* Antena &rarr; Taller
+* Reconocimiento &rarr; Taller
+* Camara &rarr; Taller
 * Memoria &rarr; Taller
 * Chasis &rarr; Taller
 * Transmision &rarr; Taller
@@ -60,6 +67,7 @@
 * Cables &rarr; Taller
 * Estructura Metalica &rarr; Fundicion
 * Revestimiento &rarr; Quimica
+* Sensores &rarr; Quimica
 * Motor &rarr; Taller
 * Bobinas &rarr; Taller
 * Imanes &rarr; Quimica
