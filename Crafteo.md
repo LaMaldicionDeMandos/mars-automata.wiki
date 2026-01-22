@@ -46,7 +46,6 @@
 * Chasis &rarr; Estructura Metalica + Revestimiento
 * Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
-* Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
 * Camara &rarr; Electronica + Vidrio
 * Brazos Roboticos &rarr; Engranajes + Lubricantes + Electronica
 
@@ -54,6 +53,7 @@
 * Transmision &rarr; Motor + Ruedas
 * Almacenaje &rarr; Estructura de Aluminio + Revestimiento
 * Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
+* Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
 * Memoria &rarr; Revestimiento + Electronica
 * Reconocimiento &rarr; Camara + Censores + Antena
 * Construcción &rarr; Estructura de Aluminio + Brazos Roboticos
