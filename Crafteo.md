@@ -44,17 +44,21 @@
 
 ### Utilidades
 * Chasis &rarr; Estructura Metalica + Revestimiento
-* Transmision &rarr; Motor + Ruedas
-* Almacenaje &rarr; Estructura de Aluminio + Revestimiento
-* Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
 * Baterias &rarr; Celda Electroquimica + Revestimiento + Electronica
 * Cables &rarr; Cobre
 * Taladro &rarr; Estructura Metalica + Engranaje + Libricantes
-* Memoria &rarr; Revestimiento + Electronica
 * Camara &rarr; Electronica + Vidrio
+
+### Modulos
+* Transmision &rarr; Motor + Ruedas
+* Almacenaje &rarr; Estructura de Aluminio + Revestimiento
+* Paneles Solares &rarr; Celdas Solares + Estructura de Aluminio + Vidrio + Electronica
+* Memoria &rarr; Revestimiento + Electronica
 * Reconocimiento &rarr; Camara + Censores + Antena
+* Construcción &rarr; Estructura de Aluminio + Engranajes + Electronica
 
 ## Construcción
+* Construccion &rarr; Taller
 * Antena &rarr; Taller
 * Reconocimiento &rarr; Taller
 * Camara &rarr; Taller
