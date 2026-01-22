@@ -25,5 +25,5 @@ Se utiliza para minar cualquier mineral, hielo o sales. Tiene una capacidad de c
 * **`deposit(Module<Deposit> module)`**
 ### Requiere:
 * **Estructura Metalica**
-* **Cabezal Perforante** **TODO**
-* **Lubricante** **TODO**
+* **Cabezal Perforante**
+* **Lubricante**
