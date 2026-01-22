@@ -66,7 +66,7 @@
 
 ## Construcción
 * Comunicacion &rarr; Taller
-* Helice &rarr; Taller
+* Helice &rarr; Impresora
 * Helicoptero &rarr; Taller
 * GPS &rarr; Taller
 * Generador Solar &rarr; Taller
@@ -76,35 +76,35 @@
 * Reconocimiento &rarr; Taller
 * Camara &rarr; Taller
 * Memoria &rarr; Taller
-* Chasis Normal &rarr; Taller
-* Chasis Pequeño &rarr; Taller
+* Chasis Normal &rarr; Impresora
+* Chasis Pequeño &rarr; Impresora
 * Transmision &rarr; Taller
 * Almacenaje &rarr; Taller
 * Paneles Solares &rarr; Taller
 * Baterias &rarr; Taller
 * Cables &rarr; Taller
-* Estructura Metalica &rarr; Fundicion
+* Estructura Metalica &rarr; Impresora
 * Revestimiento &rarr; Quimica
 * Sensores &rarr; Quimica
 * Motor &rarr; Taller
 * Bobinas &rarr; Taller
 * Imanes &rarr; Quimica
 * Ruedas &rarr; Taller
-* Estructura de Aluminio &rarr;	Fundicion
+* Estructura de Aluminio &rarr;	Impresora
 * Celdas Solares &rarr; Quimica
 * Celdas Electroquimicas &rarr;	Quimica
 * Electronica &rarr; Taller
-* Engranaje &rarr; Funcicion
+* Engranaje &rarr; Impresora
 * Acero &rarr; Fundicion
 * Hierro &rarr; Refineria
 * Aluminio &rarr; Refineria
-* Ceramica &rarr; Horno
+* Ceramica &rarr; Fundicion
 * Plastico &rarr; Quimica
 * Lubricantes &rarr; Quimica
 * Agua &rarr; Horno
 * Cobre	&rarr; Refineria
 * Caucho &rarr; Refineria
-* Vidrio &rarr; Fundicion
+* Vidrio &rarr; Horno
 * Electrolito &rarr; Quimica
 * Mineral de Hierro &rarr; Recursos
 * Mineral de Aluminio &rarr; Recursos
