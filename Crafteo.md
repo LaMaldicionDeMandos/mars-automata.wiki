@@ -50,7 +50,6 @@
 * Cables &rarr; Cobre
 * Camara &rarr; Electronica + Vidrio
 * Brazos Roboticos &rarr; Engranajes + Lubricantes + Electronica
-* Radar &rarr; Estructura de Aluminio + Antena + Electronica
 
 ### Modulos
 * Transmision &rarr; Motor + Ruedas
@@ -61,14 +60,15 @@
 * Reconocimiento &rarr; Camara + Censores + Antena
 * Construcción &rarr; Estructura de Aluminio + Brazos Roboticos
 * Generador Solar &rarr; Electronica + Panel Solar
-* GPS &rarr; Radar + Revestimiento
+* GPS &rarr; Antena + Electronica + Revestimiento
 * Helicoptero &rarr; Motor + Helice + Electronica
+* Comunicacion &rarr; Antena + Electronica + Revestimiento
 
 ## Construcción
+* Comunicacion &rarr; Taller
 * Helice &rarr; Taller
 * Helicoptero &rarr; Taller
 * GPS &rarr; Taller
-* Radar &rarr; Taller
 * Generador Solar &rarr; Taller
 * Brazos Roboticos &rarr; Taller
 * Construccion &rarr; Taller
