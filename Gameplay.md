@@ -20,3 +20,21 @@ Asi hasta que se acaben.
 El calculo sera de la siguiente manera
 `ph = h/1000`
 `pr = 1 - ph`
+
+## Crafteo
+Cada maquina primero debe ser configurada con lo que se desea craftear, si recibe un material que no es, lo rechaza.
+Luego de configurada la maquina vera que materiales tiene, si falta algun material se fija si ese material esta en la zona de carga.
+Una vez que la maquina carga todos los materiales comienza el proceso de produccion.
+Al terminar se consumen los materiales y se produce el resultado, dejandolo en la zona de descarga.
+Tanto la zona de carga como la de descarga tienen un tope maximo, el de la zona de carga no debe ser mucho pero el de descarga podria ser como el de un container.
+
+Las maquinas seguiran trabajando hasta que se apaguen o mientras no tenga configuracion, la configuracion se pisa o se puede borrar.
+
+Hay maquinas que funcionan solas, pero las quimicas y el taller requieren de un automata en la maquina (Se puede ver como un recurso mas no consumible).
+
+## Investigacion
+La investigacion sera un proceso pasivo, si bien se debe elegir que investiar, una vez seleccionada la investigacion solo se requerira que se envie al laboratorio los materiales de los productos que se quieren investigar y una vez esten, el proceso se hara automaticamente, es un proceso largo.
+
+La idea seria que una vez que se descubre un mineral, se avise que hay disponible una investigacion, y la investigacion desbloqueada sera lo que pueda hacerse con ese mineral.
+
+Si la investigacion es algo mas complejo, se necesita primero desbloquear todo lo que lo produce primero.
