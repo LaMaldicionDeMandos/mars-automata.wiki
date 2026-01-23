@@ -28,7 +28,7 @@
 * Sal &rarr; Regolito Salino
 
 ### Componentes
-* Estructura Metalica &rarr; Acero+ Aluminio
+* Estructura Metalica &rarr; Acero + Aluminio
 * Revestimiento &rarr; Ceramica + Plastico
 * Engranaje &rarr; Acero
 * Motor &rarr; Bobinas + Estructura Metalica + Lubricantes
@@ -50,6 +50,9 @@
 * Cables &rarr; Cobre
 * Camara &rarr; Electronica + Vidrio
 * Brazos Roboticos &rarr; Engranajes + Lubricantes + Electronica
+* Tanque Presurizado de CO<sub>2</sub> &rarr; Estructura Metalica + Tuberias + Motor
+* Tuberia &rarr; Estructura Metalica
+* Bombonas de Gas &rarr; Estructura Metalica
 
 ### Modulos
 * Transmision &rarr; Motor + Ruedas
@@ -65,6 +68,9 @@
 * Comunicacion &rarr; Antena + Electronica + Revestimiento
 
 ## Construcción
+* Bombonas de Gas &rarr; Taller
+* Tanque Presurizado de CO<sub>2</sub> &rarr; Se construye en el lugar
+* Tuberia &rarr; Impresora
 * Comunicacion &rarr; Taller
 * Helice &rarr; Impresora
 * Helicoptero &rarr; Taller
