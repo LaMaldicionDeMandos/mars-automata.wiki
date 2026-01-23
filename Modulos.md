@@ -11,9 +11,9 @@ Se utiliza para que un Automata tenga mobilidad.
 ## Container
 Se utiliza para contener materiales, tiene una capacidad limitada
 ### Funciones
-* **`put(Type type, amount)`**
-* **`push(Type, amount)`**
-* **`pushAll(Type)`**
+* **`async? put(Type type, amount)`**
+* **`async? push(Type, amount)`**
+* **`async? pushAll(Type)`**
 ### Requiere:
 * **Estructura de Aluminio**
 * **Revestimiento**
@@ -42,7 +42,7 @@ Aumenta la capacidad de almacenamiento, tambien permite persistir datos aunque s
 Posee herramientas para reconocer el terreno y descubrir yasimientos, es pasivo. A medida que se mueve va descubriendo el terreno en un radio de 1 tile.
 Tambien permite detectar yasimientos en determinada direccion
 ### Funciones
-* **`test(Direction direction)`** Devuelve que porcentaje hay de cada materia prima.
+* **`async test(Direction direction)`** Devuelve que porcentaje hay de cada materia prima.
 ### Requiere:
 * **Camara**
 * **Sensores**
@@ -55,12 +55,12 @@ La base de datos puede actualizarse via wifi si el Automata posee tambien un mod
 ### Funciones
 * **`updateWifi()`**
 * **`update()`**
-* **`configureMachine(Machine machine, Blueprint blueprint)`**
-* **`build(Machine<Workshop> machine, Blueprint blueprint)`**
-* **`getItem(Direction direction)`**
-* **`getItem(Module<Container> container)`**
-* **`deposit(Direction direction)`**
-* **`deposit(Module<Container> container)`**
+* **`async configureMachine(Machine machine, Blueprint blueprint)`**
+* **`async build(Machine<Workshop> machine, Blueprint blueprint)`**
+* **`async getItem(Direction direction)`**
+* **`async getItem(Module<Container> container)`**
+* **`async deposit(Direction direction)`**
+* **`async deposit(Module<Container> container)`**
 * **`getBluprints()`**
 * **`getBluprints(Machine machine)`**
 
@@ -85,7 +85,7 @@ Podria llenarse de polvo y requeriria limpieza.
 Permite a un Automata poder ir a un lugar especifico, usa pathfinding para encontrar el camino adecuado, se puede configurar que hacer en caso de colicion. El modulo se comunica con el modulo de transmision, si no tiene, se producira un error.
 ### Funciones
 * **`configureCollitions(Direction direction)`** Si hay una colicion se mueve en la direccion indicada, si no recibe nada se queda en el lugar, al terminar la acciion recalcula el camino.
-* **`goTo(Position position)`**
+* **`async goTo(Position position)`**
 
 ### Requiere:
 * **Antena**
@@ -104,4 +104,17 @@ Permite comunicarse con el sistema de mensajeria de la base. Esto permite poder 
 ### Requiere:
 * **Antena**
 * **Revestimiento**
+* **Electronica**
+
+## Helicoptero
+Sirve para volar, consume un poco mas de energia pero se mueve un pooc mas rapido y puede volar por encima de las montañas.
+Solo se puede usar con un chasis pequeño ya que no soporta mucha carga.
+### Funciones
+* **`async up()`** Empieza a volar, ya ahi comienza a consumir energia aunque no se este moviendo 
+* **`async move(Direction dir)`**
+* **`async down()`** 
+
+### Requiere:
+* **Motor**
+* **Helice**
 * **Electronica**
