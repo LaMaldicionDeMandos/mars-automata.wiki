@@ -38,3 +38,8 @@ La investigacion sera un proceso pasivo, si bien se debe elegir que investiar, u
 La idea seria que una vez que se descubre un mineral, se avise que hay disponible una investigacion, y la investigacion desbloqueada sera lo que pueda hacerse con ese mineral.
 
 Si la investigacion es algo mas complejo, se necesita primero desbloquear todo lo que lo produce primero.
+
+## Recoleccion de CO<sub>2</sub>
+El CO<sub>2</sub> se acumula constantemente en un tanque presurizado, se va acumulando lentamente y cuando se necesita se acumula llenan bombonas con el  CO<sub>2</sub> de este tanque, El tanque tiene un tope paximo y se puede vaciar, si se vacia la unica opcion es esperar a que se vuelva a cargar lentamente.
+
+El tanque se puede fabricar, requerira mucha cantidad de elementos porque debe ser grande.
