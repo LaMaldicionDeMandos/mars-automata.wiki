@@ -5,5 +5,6 @@
 * [[Condiciones Iniciales]]
 * [[Modulos]]
 * [[Automata Arquitectura]]
+* [[Gameplay]]
 
 
