@@ -1,1 +1,59 @@
 # Maquinas
+Las Maquinas son los lugares donde se craftean cosas, se pueden construir pero suelen requerir de muchos materiales.
+Se construyen en el terreno llano, pero si no se construye pegado a la base, se deben construir cables para conectarlos a una fuente de energia.
+
+## Tanque de CO<sub>2</sub>
+Es un tanque donde se almacena el CO<sub>2</sub> presurizado, este va acumulando CO<sub>2</sub> en forma lenta pero constante para poder ser usado, tambien puden cargarse bombonas de gas para su uso remoto.
+
+Si se instala separada de la base, requerira coneccion de gas y electricidad
+
+### Requiere para la construcción
+* **Estructura Metalica: 10**
+* **Tuberias: 8**
+* **Motor: 1**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|CO<sub>2</sub>|||0.1|
+
+### Consumo
+* **Energia: 0.05/s**
+
+## Refineria
+Es una maquina que separa el mineral para conseguir elementos puros, por ejemplo transforma el mineral de hierro en lingotes de hierro.
+
+### Requiere para la construcción
+* **Estructura Metalica: 4**
+* **Motor: 1**
+* **Engranajes: 20**
+* **Revestimiento: 1**
+* **Estructura Metalica: 4**
+* **Almacenaje: 2**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Hierro|Mineral de Hierro|5|0.05|
+|Aluminio|Mineral de Aluminio|5|0.05|
+|Cobre|Mineral de Cobre|5|0.05|
+|Silicio|Minerales Raros|5|0.05|
+|Sales|Regolito Salino|5|0.05|
+### Consumo
+* **Energia: 0.2/s**
+
+## Horno
+Sirve para calentar materiales para transformarlos en otra cosa
+
+### Requiere para la construcción
+* **Ceramica: 4**
+* **Hierro: 2**
+* **Regolito: 20**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Agua|Hielo|0.5|0.3|
+|Vidrio|Regolito|5|0.1|
+### Consumo
+* **Energia: 0.8/s**
