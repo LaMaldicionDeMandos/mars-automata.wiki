@@ -57,3 +57,42 @@ Sirve para calentar materiales para transformarlos en otra cosa
 |Vidrio|Regolito|5|0.1|
 ### Consumo
 * **Energia: 0.8/s**
+
+## Fundicion
+Produce compuestos a muy altas temperaturas
+
+### Requiere para la construcción
+* **Ceramica: 8**
+* **Acero: 4**
+* **Horno: 1**
+* **Engranajes: 10**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Ceramica|Regolito|20|0.01|
+|Acero|Hierro|5|0.05|
+||Aluminio|1|
+### Consumo
+* **Energia: 1.2/s**
+
+## Impresora
+Es una impresora 3d sirve para producir estructuras de una sola pieza de cualquier material.
+
+### Requiere para la construcción
+* **Estructura Metalica: 3**
+* **Estructura de Alumino: 3**
+* **Revestimiento: 6**
+* **Engranajes: 7**
+* **Electronica: 6**
+* **Ceramica: 4**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Estructura de Aluminio|Aluminio|4|0.01|
+|Estructura de Metalica|Hierro|4|0.008|
+|Engranaje|Acero|2|0.2|
+|Faltan Helice y Tuberia|
+### Consumo
+* **Energia: 0.4/s**
