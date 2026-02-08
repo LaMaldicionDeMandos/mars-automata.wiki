@@ -91,8 +91,11 @@ Es una impresora 3d sirve para producir estructuras de una sola pieza de cualqui
 |Preducto|Requiere|Cantidad|Produccion/Segundo|
 |--------|:-------|-------:|-----------------:|
 |Estructura de Aluminio|Aluminio|4|0.01|
-|Estructura de Metalica|Hierro|4|0.008|
+|Estructura Metalica|Hierro|4|0.008|
 |Engranaje|Acero|2|0.2|
-|Faltan Helice y Tuberia|
+|Helice|Lubricantes|2|0.006|
+||Plastico|4|
+||Engranajes|2|
+|Tuberia|Estructura Metalica|2|0.1|
 ### Consumo
 * **Energia: 0.4/s**
