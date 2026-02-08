@@ -92,6 +92,8 @@ Es una impresora 3d sirve para producir estructuras de una sola pieza de cualqui
 |--------|:-------|-------:|-----------------:|
 |Estructura de Aluminio|Aluminio|4|0.01|
 |Estructura Metalica|Hierro|4|0.008|
+|Rebestimiento|Plastico|4|0.012|
+||Ceramica|1|
 |Engranaje|Acero|2|0.2|
 |Helice|Lubricantes|2|0.006|
 ||Plastico|4|
@@ -99,3 +101,87 @@ Es una impresora 3d sirve para producir estructuras de una sola pieza de cualqui
 |Tuberia|Estructura Metalica|2|0.1|
 ### Consumo
 * **Energia: 0.4/s**
+
+## Planta Quimica
+Es un laboratorio quimico de gran energia, se pueden producir todo tipo de compuestos quimicos
+
+### Requiere para la construcción
+* **Estructura de Alumino: 3**
+* **Revestimiento: 6**
+* **Vidrio: 20**
+* **Electronica: 5**
+* **Celdas Electroquimicas: 10**
+* **Electrolito: 10**
+* **Baterias: 2**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Sensores|Plastico|1|0.1|
+|Celda Electroquimica|Cobre|10|0.07|
+||Electrolito|6|
+|Lubricantes|CO<sub>2</sub>|10|0.08|
+||Agua|1|
+|Plastico|CO<sub>2</sub>|10|0.01|
+||Agua|8|
+|Caucho|CO<sub>2</sub>|12|0.005|
+||Agua|4|
+|Imanes|Hierro|1|0.1|
+||Sales|5|
+|Electrolito|Agua|3|0.05|
+||CO<sub>2</sub>|8|
+||Sales|6|
+|Celdas Solares|Ceramica|8|0.001|
+||Cobre|5|
+||Silicio|5|
+### Consumo
+* **Energia: 0.55/s**
+
+## Taller
+Lugar donde los Automatas Craftean la mayoria de los componentes y utilidades, requiere que un automata realice el trabajo.
+
+### Requiere para la construcción
+* **Estructura de Alumino: 3**
+* **Estructura Metalica: 4**
+* **Revestimiento: 4**
+* **Electronica: 8**
+
+### Producción
+|Preducto|Requiere|Cantidad|Produccion/Segundo|
+|--------|:-------|-------:|-----------------:|
+|Helicoptero|Helice|4|0.01|
+||Electronica|16|
+||Motor|4|
+|Constructor|Brazos Roboticos|2|0.04|
+||Estructura Metalica|1|
+|Transmision|Ruedas|4|0.011|
+||Motor|4|
+|GPS|Rebestimiento|1|0.02|
+||Antena|2|
+||Electronica|12|
+|Comunicacion|Revestimiento|1|0.03|
+||Antena|1|
+||Electronica|6|
+|Reconocimiento|Antena|1|0.025|
+||Sensores|5|
+||Camara|4|
+|Generador Solar|Paneles Solares|4|0.02|
+||Electronica|4|
+|Bombona de Gas|Estructura Metalica|2|0.1|
+|Brazo Robotico|Lubricantes|3|0.01|
+||Engranajes|8|
+||Electronica|10|
+|Ruedas|Caucho|3|0.05|
+||Engranajes|3|
+|Taladro|Lubricantes|10|0.006|
+||Estructura Metalica|5|
+||Engranajes|20|
+|Motor|Lubricantes|5|0.01|
+||Estructura Metalica|4|
+||Bobina|2|
+|Chasis|Revestimiento|2|0.035|
+||Estructura Metalica|2|
+|Antena|Estructura Metalica|1|0.05|
+||Cobre|6|
+### Consumo
+* **Energia: 0.55/s**
