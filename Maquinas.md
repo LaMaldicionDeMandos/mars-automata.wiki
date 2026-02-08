@@ -131,7 +131,7 @@ Es un laboratorio quimico de gran energia, se pueden producir todo tipo de compu
 |Electrolito|Agua|3|0.05|
 ||CO<sub>2</sub>|8|
 ||Sales|6|
-|Celdas Solares|Ceramica|8|0.001|
+|Celdas Solares|Ceramica|1|0.01|
 ||Cobre|5|
 ||Silicio|5|
 ### Consumo
@@ -183,5 +183,24 @@ Lugar donde los Automatas Craftean la mayoria de los componentes y utilidades, r
 ||Estructura Metalica|2|
 |Antena|Estructura Metalica|1|0.05|
 ||Cobre|6|
+|Almacen|Estructura de Alimunio|1|0.07|
+||Revestimiento|6|
+|Paneles Solares|Vidrio|6|0.017|
+||Estructura de Aluminio|1|
+||Celdas Solares|6|
+||Electronica|8|
+|Memoria|Revestimiento|1|0.002|
+||Electronica|3|
+|Bateria|Rebestimiento|1|0.035|
+||Celda Electroquimica|4|
+||Electronica|1|
+|Camara|Vidrio|3|0.045|
+||Electronia|3|
+|Bobina|Cobre|8|0.025|
+||Imanes|2|
+|Electronica|Plastico|1|0.013|
+||Cobre|2|
+||Silicio|6|
+|Cableado|Cobre|4|0.2|
 ### Consumo
 * **Energia: 0.55/s**
