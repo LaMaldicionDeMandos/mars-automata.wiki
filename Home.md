@@ -2,6 +2,7 @@
 
 ## Indice
 * [[Crafteo]]
+* [[Crafteo V2]]
 * [[Condiciones Iniciales]]
 * [[Modulos]]
 * [[Automata Arquitectura]]
