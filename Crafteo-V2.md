@@ -41,4 +41,33 @@ Estos materiales se obtienen al procesar los minerales o sales, son los compuest
 |Mineral de Aluminio|Aluminio|1 → 0.6|6|6|Refinadora|
 |Mineral de Cobre|Cobre|1 → 0.65|5|5|Refinadora|
 |Regolito Salino|Sales|1 → 0.8|4|4|Refinadora|
-|Tierras Raras|Silicio|1 → 0.4|8|10|Refinadora|
+|Tierras Raras|Silicio Refinado|1 → 0.4|8|10|Refinadora|
+
+## Compuestos
+Son Materiales que se obtienen a partir de los materiales basicos, pueden producirse con 1, 2 o mas ateriales basicos o compuestos
+|Producto|Recurso|Cantidad|Ticks|Energia necesaria|Maquina que lo produce|
+|:-------|:------|-------:|----:|----------------:|:---------------------|
+|Silicio Refinado|Silicio|2|6|8|Horno Termico|
+|Placa Conductora|Cobre|2|5|6|Fabrica de Componentes|
+||Ceramica|1|
+
+## Componentes
+Son los componentes que forman parte de un item final, por si solos no suelen ser utiles, aunque pueden serlo, por ejemplo el cableado tambien puede ser un item final
+
+|Producto|Recurso|Cantidad|Ticks|Energia necesaria|Maquina que lo produce|
+|:-------|:------|-------:|----:|----------------:|:---------------------|
+|Celda Solar|Silicio Refinado|2|8|12|Fabrica de Componentes|
+||Placa Conductora|1|
+|Estructura de Aluminio|Aluminio|3|6|6|Impresora 3D|
+||Ceramica|2|
+|Cableado|Cobre|2|3|3|Fabrica de Componentes|
+||Plastico?|??|
+
+## Items
+Estos son los items finales, son objetos utilizables que cumplen alguna función aunque tambien pueden ser componentes para objetos más complejos.
+
+|Producto|Recurso|Cantidad|Ticks|Energia necesaria|Maquina que lo produce|
+|:-------|:------|-------:|----:|----------------:|:---------------------|
+|Panel Solar|Celda Solar|1|4|2|Ensambladora|
+||Estructura de Aluminio|1|
+||Cableado|1|
