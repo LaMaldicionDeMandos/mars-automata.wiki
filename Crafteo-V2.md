@@ -2,19 +2,20 @@
 **Nota:** Los elementos que se encuentran en esta documentación no son los definitivos, pueden ir cambiando.
 
 ## Concepto de Capas de producción 
-Teniendo se definen niveles de capas con las siguientes reglas.
-* Los objetos de una capa pueden construirse a partir objetos de capas inferiores o de su misma capa.
-* Los objetos de una capa no pueden construirse a partir de objetos de capas superiores.
+Teniendo se definen niveles de capas
 
-### Capas
-0. **Recursos Naturales**
-1. **Materiales Basicos**
-2. **Materiales Procedados/Compuestos**
-3. **Componentes**
-4. **Items Finales**
+### Niveles
+Resursos Basicos → Materiales Basicos → Compuestos → Componentes → Items finales
 
-Por ejemplo un material basico puede ser Hierro que se obtiene a partir de mineral de hierro que es un Recurso Natural, un electrolito puede ser un compuesto que se genera a partir de agua (Material basico) y Sales (material basico), podria haber Compuestos que se fabrican a partir de un Materiales basicos y Recursos basicos.
+Por ejemplo un material basico puede ser Hierro que se obtiene a partir de mineral de hierro que es un Recurso Basico, un electrolito puede ser un compuesto que se genera a partir de agua (Material basico) y Sales (material basico), podria haber Compuestos que se fabrican a partir de un Materiales basicos y Recursos basicos.
 
+### Subtipos de componentes
+Los componentes tienen subtipos, es solamente una forma de organizar los componentes dentro del juego.
+* **Energeticos:** Relacionados con generación, almacenamiento o conducción de energía.
+* **Estructurales:** Dan forma física y soporte.
+* **Electronicos:** Todo lo que tenga lógica o procesamiento.
+* **Electromecanicos:** Realizan una funcion mecanica.
+* **Quimicos:** .
 
 ## Maquinas
 Son las maquinas que se encargaran de craftear.
@@ -45,7 +46,7 @@ Estos materiales se obtienen al procesar los minerales o sales, son los compuest
 |Mineral de Aluminio|Aluminio|1 → 0.6|6|6|Refinadora|
 |Mineral de Cobre|Cobre|1 → 0.65|5|5|Refinadora|
 |Regolito Salino|Sales|1 → 0.8|4|4|Refinadora|
-|Tierras Raras|Silicio Refinado|1 → 0.4|8|10|Refinadora|
+|Tierras Raras|Silicio|1 → 0.4|8|10|Refinadora|
 
 ## Compuestos
 Son Materiales que se obtienen a partir de los materiales basicos, pueden producirse con 1, 2 o mas ateriales basicos o compuestos
@@ -61,30 +62,30 @@ Son Materiales que se obtienen a partir de los materiales basicos, pueden produc
 ## Componentes
 Son los componentes que forman parte de un item final, por si solos no suelen ser utiles, aunque pueden serlo, por ejemplo el cableado tambien puede ser un item final
 
-|Producto|Recurso|Cantidad|Ticks|Energia necesaria|Maquina que lo produce|
-|:-------|:------|-------:|----:|----------------:|:---------------------|
-|Celda Solar|Silicio Refinado|2|8|12|Fabrica de Componentes|
-||Placa Conductora|1|
-|Estructura de Aluminio|Aluminio|3|6|6|Impresora 3D|
-||Ceramica|2|
-|Cableado|Cobre|2|3|3|Fabrica de Componentes|
-||Plastico?|??|
-|Celda Electroquimica|Electrolito|1|6|8|Fabrica de Componentes|
-||Placa Conductora|1|
-||Aluminio|1|
-|Microchip|Silicio Refinado|2|8|10|Fabrica de componentes|
-||Placa Conductora|1|
-|Electronica|Placa Conductora|1|5|6|Fabrica de Componentes|
-||Cobre|1|
-|CPU|Microchip|1|6|6|Ensambladora|
-||Electronica|1
-||Cobre|1|
-|Motor Electrico|Bobina|1|6|7|Ensambladora|
-||Estructura de Aluminio|1|
-|Bobina|Cableado|2|6|2|Fabrica de Componentes|
-||Iman|1|
-|Rueda|Aluminio|2|5|5|Impresora 3D|
-||Ceramica|1|
+|Producto|Subtipo|Recurso|Cantidad|Ticks|Energia necesaria|Maquina que lo produce|
+|:-------|:------|:------|-------:|----:|----------------:|:---------------------|
+|Celda Solar|Energetico|Silicio Refinado|2|8|12|Fabrica de Componentes|
+|||Placa Conductora|1|
+|Estructura de Aluminio|Estructural|Aluminio|3|6|6|Impresora 3D|
+|||Ceramica|2|
+|Cableado|Energetico|Cobre|2|3|3|Fabrica de Componentes|
+|||Plastico?|??|
+|Celda Electroquimica|Energetico|Electrolito|1|6|8|Fabrica de Componentes|
+|||Placa Conductora|1|
+|||Aluminio|1|
+|Microchip|Electronico|Silicio Refinado|2|8|10|Fabrica de componentes|
+|||Placa Conductora|1|
+|Electronica|Electronico|Placa Conductora|1|5|6|Fabrica de Componentes|
+|||Cobre|1|
+|CPU|Electronico|Microchip|1|6|6|Ensambladora|
+|||Electronica|1
+|||Cobre|1|
+|Motor Electrico|Electromecanico|Bobina|1|6|7|Ensambladora|
+|||Estructura de Aluminio|1|
+|Bobina|Electromecanico|Cableado|2|6|2|Fabrica de Componentes|
+|||Iman|1|
+|Rueda|Electromecanico?|Aluminio|2|5|5|Impresora 3D|
+|||Ceramica|1|
 
 ## Items
 Estos son los items finales, son objetos utilizables que cumplen alguna función aunque tambien pueden ser componentes para objetos más complejos.
