@@ -1,15 +1,19 @@
 # Crafteo
 **Nota:** Los elementos que se encuentran en esta documentación no son los definitivos, pueden ir cambiando.
 
-## Concepto de Cadena de producción 
-Como consepto quiero seguir una cadena de producción en el que el item final se construye a partir de componentes más simples y estos de otros más simples aún llegando al recurso basico.
+## Concepto de Capas de producción 
+Teniendo se definen niveles de capas con las siguientes reglas.
+* Los objetos de una capa pueden construirse a partir objetos de capas inferiores o de su misma capa.
+* Los objetos de una capa no pueden construirse a partir de objetos de capas superiores.
 
-La cadena se divide en niveles que representan el tipo de objeto que se craftea, aunque no necesariamente debe ser estricta algunos objetos pueden saltearse niveles.
+### Capas
+0. **Recursos Naturales**
+1. **Materiales Basicos**
+2. **Materiales Procedados/Compuestos**
+3. **Componentes**
+4. **Items Finales**
 
-### Niveles
-Resursos Basicos → Materiales Basicos → Compuestos → Componentes → Items finales
-
-Por ejemplo un material basico puede ser Hierro que se obtiene a partir de mineral de hierro que es un Recurso Basico, un electrolito puede ser un compuesto que se genera a partir de agua (Material basico) y Sales (material basico), podria haber Compuestos que se fabrican a partir de un Materiales basicos y Recursos basicos.
+Por ejemplo un material basico puede ser Hierro que se obtiene a partir de mineral de hierro que es un Recurso Natural, un electrolito puede ser un compuesto que se genera a partir de agua (Material basico) y Sales (material basico), podria haber Compuestos que se fabrican a partir de un Materiales basicos y Recursos basicos.
 
 
 ## Maquinas
@@ -52,6 +56,7 @@ Son Materiales que se obtienen a partir de los materiales basicos, pueden produc
 ||Ceramica|1|
 |Electrolito|Agua|1|4|5|Horno Termico|
 ||Sales|1|
+|Iman|Hierro|2|5|6|Horno Termico|
 
 ## Componentes
 Son los componentes que forman parte de un item final, por si solos no suelen ser utiles, aunque pueden serlo, por ejemplo el cableado tambien puede ser un item final
@@ -67,6 +72,19 @@ Son los componentes que forman parte de un item final, por si solos no suelen se
 |Celda Electroquimica|Electrolito|1|6|8|Fabrica de Componentes|
 ||Placa Conductora|1|
 ||Aluminio|1|
+|Microchip|Silicio Refinado|2|8|10|Fabrica de componentes|
+||Placa Conductora|1|
+|Electronica|Placa Conductora|1|5|6|Fabrica de Componentes|
+||Cobre|1|
+|CPU|Microchip|1|6|6|Ensambladora|
+||Electronica|1
+||Cobre|1|
+|Motor Electrico|Bobina|1|6|7|Ensambladora|
+||Estructura de Aluminio|1|
+|Bobina|Cableado|2|6|2|Fabrica de Componentes|
+||Iman|1|
+|Rueda|Aluminio|2|5|5|Impresora 3D|
+||Ceramica|1|
 
 ## Items
 Estos son los items finales, son objetos utilizables que cumplen alguna función aunque tambien pueden ser componentes para objetos más complejos.
@@ -78,3 +96,12 @@ Estos son los items finales, son objetos utilizables que cumplen alguna función
 ||Cableado|1|
 |Bateria|Celda Electroquimica|2|5|4|Ensambladora|
 ||Estructura de Aluminio|1|
+|Chasis Pequeño|Estructura de Aluminio|1|6|5|Ensambladora|
+||Celda Electroquimica|1|
+||CPU|1|
+|Chasis Grande|Estructura de Aluminio|2|10|8|Ensambladora|
+|Celda Electroquimica|2|
+||CPU|1|
+|Modulo de Tracción|Motor electrico|1|6|5|Ensambladora|
+||Ruedas|4|
+||Cableado|1|
