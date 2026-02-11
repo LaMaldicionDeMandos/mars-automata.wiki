@@ -1,7 +1,7 @@
 # Crafteo
 **Nota:** Los elementos que se encuentran en esta documentación no son los definitivos, pueden ir cambiando.
 
-## Concepto deCadena de producción 
+## Concepto de Cadena de producción 
 Como consepto quiero seguir una cadena de producción en el que el item final se construye a partir de componentes más simples y estos de otros más simples aún llegando al recurso basico.
 
 La cadena se divide en niveles que representan el tipo de objeto que se craftea, aunque no necesariamente debe ser estricta algunos objetos pueden saltearse niveles.
@@ -50,6 +50,8 @@ Son Materiales que se obtienen a partir de los materiales basicos, pueden produc
 |Silicio Refinado|Silicio|2|6|8|Horno Termico|
 |Placa Conductora|Cobre|2|5|6|Fabrica de Componentes|
 ||Ceramica|1|
+|Electrolito|Agua|1|4|5|Horno Termico|
+||Sales|1|
 
 ## Componentes
 Son los componentes que forman parte de un item final, por si solos no suelen ser utiles, aunque pueden serlo, por ejemplo el cableado tambien puede ser un item final
@@ -62,6 +64,9 @@ Son los componentes que forman parte de un item final, por si solos no suelen se
 ||Ceramica|2|
 |Cableado|Cobre|2|3|3|Fabrica de Componentes|
 ||Plastico?|??|
+|Celda Electroquimica|Electrolito|1|6|8|Fabrica de Componentes|
+||Placa Conductora|1|
+||Aluminio|1|
 
 ## Items
 Estos son los items finales, son objetos utilizables que cumplen alguna función aunque tambien pueden ser componentes para objetos más complejos.
@@ -71,3 +76,5 @@ Estos son los items finales, son objetos utilizables que cumplen alguna función
 |Panel Solar|Celda Solar|1|4|2|Ensambladora|
 ||Estructura de Aluminio|1|
 ||Cableado|1|
+|Bateria|Celda Electroquimica|2|5|4|Ensambladora|
+||Estructura de Aluminio|1|
