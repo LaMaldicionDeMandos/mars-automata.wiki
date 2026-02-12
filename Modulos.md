@@ -9,8 +9,10 @@ Se utiliza para que un Automata tenga mobilidad.
 * **Rueda**
 
 ## Container
-Se utiliza para contener materiales, tiene una capacidad limitada
+Se utiliza para contener materiales, tiene una capacidad limitada de 50
 ### Funciones
+* **`capacity()`**
+* **`remaining()`**
 * **`async? put(Type type, amount)`**
 * **`async? push(Type, amount)`**
 * **`async? pushAll(Type)`**
