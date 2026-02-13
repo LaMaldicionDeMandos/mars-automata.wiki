@@ -120,3 +120,10 @@ Solo se puede usar con un chasis pequeño ya que no soporta mucha carga.
 * **Motor**
 * **Helice**
 * **Electronica**
+
+## Modulo de Bateria Extendida
+Agrega una bateria al Automata para tener mayor autonomia.
+### Funciones
+
+### Requiere:
+No se todavia.
