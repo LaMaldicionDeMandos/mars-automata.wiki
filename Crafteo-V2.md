@@ -15,6 +15,7 @@ Los componentes tienen subtipos, es solamente una forma de organizar los compone
 * **Estructurales:** Dan forma física y soporte.
 * **Electronicos:** Todo lo que tenga lógica o procesamiento.
 * **Electromecanicos:** Realizan una funcion mecanica.
+* **Sensorial:** Revela informacion oculta.
 * **Quimicos:** .
 
 ## Maquinas
@@ -84,8 +85,30 @@ Son los componentes que forman parte de un item final, por si solos no suelen se
 |||Estructura de Aluminio|1|
 |Bobina|Electromecanico|Cableado|2|6|2|Fabrica de Componentes|
 |||Iman|1|
-|Rueda|Electromecanico?|Aluminio|2|5|5|Impresora 3D|
+|Rueda|Electromecanico|Aluminio|2|5|5|Impresora 3D|
 |||Ceramica|1|
+|Sistema de Transmision|Electromecanico|Rueda|4|6|6|Ensambladora|
+|||Estructura de Aluminio|1|
+|Compartimiento de almacenamiento|Estructural|Estructura de Aluminio|2|5|4|Ensambladora|
+|||Ceramica|1|
+|Cabezal de Perforación|Electromecanico|Hierro|3|4|4|Impresora 3D|
+|||Ceramica|1|
+|Actuador Rotacional|Electromecanico|Motor Electrico|1|5|3|Ensambladora|
+|||Estructura de Aluminio|1|
+|Banco de Memoria|Electronico|Microchip|1|7|8|Fabrica de Componentes|
+|||Electronica|1|
+|||Placa Conductora|1|
+|Sensor de Terreno|Sensorial|Microchip|1|6|7|Fabrica de Componentes|
+|||Electronica|1|
+|||Cableado|1|
+|Brazo Robotico|Electromecanico|Actuador Rotacional|1|7|6|Ensambladora|
+|||Estructura de Aluminio|1|
+|||Cableado|1|
+|Antena|Sensorial|Microchip|1|6|7|Fabrica de Componentes|
+|||Cableado|1|
+|||Estructura de Aluminio|
+|Rotor|Electromecanico|Estructura de Aluminio|1|5|4|Fabrica de Componentes|
+|||Motor Electrico|1|
 
 ## Items
 Estos son los items finales, son objetos utilizables que cumplen alguna función aunque tambien pueden ser componentes para objetos más complejos.
@@ -103,6 +126,37 @@ Estos son los items finales, son objetos utilizables que cumplen alguna función
 |Chasis Grande|Estructura de Aluminio|2|10|8|Ensambladora|
 |Celda Electroquimica|2|
 ||CPU|1|
-|Modulo de Tracción|Motor electrico|1|6|5|Ensambladora|
-||Ruedas|4|
+|Modulo de Tracción|Motor electrico|1|8|6|Ensambladora|
+||Sistema de Transmision|1|
 ||Cableado|1|
+|Modulo Container|Compartimiento de Alacenamiento|1|6|4|Ensambladora|
+||Cableado|1|
+|Modulo Taladro|Cabezal de Perforación|1|9|7|Ensambladora|
+||Actuador Totacional|1|
+||Cableado|1|
+|Modulo de Memoria|Banco de Memoria|1|6|5|Ensambladora|
+||Estructura de Aluminio|1|
+||Cableado|1|
+|Modulo de Exploracion|Sensor de Terreno|1|8|6|Ensambladora|
+||Estructura de Aluminio|1|
+||Placa Conductora|1|
+|Modulo Constructor|Brazo Robotico|2|10|8|Ensambladora|
+||Placa Conductora|1|
+||Cableado|1|
+|Modulo de Panel solar|Celda Solar|1|6|5|Ensambladora|
+||Estructura de Aluminio|1|
+||Cableado|1|
+|Modulo GPS|Antena|1|7|6|Ensambladora|
+||Microchip|1|
+||Placa Conductora|1|
+|Modulo de Mensajeria|Antena|1|9|8|Ensambladora|
+||Electronica|1|
+||Cableado|1|
+||Microchip|1|
+|Modulo de Vuelo|Rotor|2|10|9|Ensambladora|
+||Electronica|1|
+||Cableado|1|
+|Modulo de Bateria Extendida|Celda Electroquimica|2|8|7|Ensambladora|
+||Cableado|2|
+||Placa Conductora|1|
+||Estructura de Aluminio|1|
